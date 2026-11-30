@@ -28,6 +28,8 @@ for direction.
 
 ## Phase 3 — final evidence
 
+- Reflective journal (3.1): [Ignacio Peralta](fase3/Peralta_Ignacio_3.1_APT122_DiarioReflexionFase3.docx).
+- [Final project presentation (Spanish)](fase3/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx).
 - [Cierre e innovación](fase3/cierre-e-innovacion.md): development closeout and innovation summary, not production approval.
 - [Visión del producto](fase3/vision-del-producto.md): audience, problem, value, scope and success criteria.
 - [Backlog priorizado](fase3/backlog-priorizado.md): recorded priorities and links to Sprint Backlogs, Definitions of Done and retrospectives.
